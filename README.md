@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/mihawnk-nft/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/reward.svg)](https://make.fun/c/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 
 An entry for the [make.fun](https://make.fun/c/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
-bounty "One Word for Your Wi-Fi Speed Right Now" — nail your Wi-Fi speed
+[bounty](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
+"One Word for Your Wi-Fi Speed Right Now" — nail your Wi-Fi speed
 in one unforgettable word, then a punchy note of eight words or fewer.
 A comedy editor judge pays the fastest laugh first.
 
